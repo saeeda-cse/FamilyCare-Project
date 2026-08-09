@@ -1,0 +1,782 @@
+/* ===========================
+   Dashboard Layout
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#F6FAFD;
+    font-family:'Poppins',sans-serif;
+}
+
+.dashboard{
+    display:flex;
+    min-height:100vh;
+}
+
+/* ===========================
+   Sidebar
+=========================== */
+
+.sidebar{
+    width:260px;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(18px);
+    box-shadow:0 10px 40px rgba(91,141,239,.12);
+
+    padding:35px 25px;
+
+    position:fixed;
+    top:0;
+    left:0;
+    bottom:0;
+}
+
+.sidebar h2{
+    color:#4F8EF7;
+    font-size:28px;
+    margin-bottom:45px;
+    font-weight:700;
+}
+
+.sidebar h2 i{
+    color:#65C89C;
+    margin-right:10px;
+}
+.sidebar ul{
+    list-style:none;
+    padding:0;
+}
+
+.sidebar li{
+    display:flex;
+    align-items:center;
+    gap:14px;
+
+    padding:15px 18px;
+    margin-bottom:12px;
+
+    border-radius:14px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.sidebar li:hover{
+
+    background:#EEF5FF;
+    color:#4F8EF7;
+
+}
+
+.sidebar li.active{
+
+    background:#4F8EF7;
+    color:#fff;
+
+}
+
+.sidebar li i{
+
+    width:22px;
+    text-align:center;
+
+}
+.content{
+    flex:1;
+    margin-left:260px;
+    padding:40px;
+}
+/* ===========================
+   Main Content
+=========================== */
+
+.content{
+    flex:1;
+    margin-left:260px;
+    padding:40px;
+}
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:40px;
+}
+
+.topbar h2{
+    font-size:32px;
+    font-weight:700;
+    color:#2D4A66;
+}
+/* ===========================
+   Dashboard Cards
+=========================== */
+
+.cards{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+
+}
+
+.card-box{
+
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(15px);
+
+    border-radius:24px;
+
+    padding:30px;
+
+    box-shadow:0 15px 40px rgba(91,141,239,.10);
+
+    transition:.35s;
+
+}
+
+.card-box:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 25px 55px rgba(91,141,239,.18);
+
+}
+
+.card-box i{
+
+    font-size:34px;
+
+    color:#4F8EF7;
+
+    margin-bottom:20px;
+
+}
+
+.card-box h3{
+
+    color:#6B7280;
+
+    font-size:18px;
+
+    margin-bottom:12px;
+
+}
+
+.card-box h1{
+
+    color:#2D4A66;
+
+    font-size:42px;
+
+    font-weight:700;
+
+}
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:992px){
+
+    .sidebar{
+
+        position:relative;
+        width:100%;
+
+    }
+
+    .content{
+
+        margin-left:0;
+
+    }
+
+    .dashboard{
+
+        flex-direction:column;
+
+    }
+
+    .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+/* ===========================
+   Dashboard Panels
+=========================== */
+
+.dashboard-grid{
+
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:25px;
+    margin-top:35px;
+
+}
+
+.dashboard-panel{
+
+    background:rgba(255,255,255,.92);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:24px;
+
+    padding:30px;
+
+    box-shadow:0 15px 40px rgba(91,141,239,.10);
+
+}
+
+.dashboard-panel h3{
+
+    color:#2D4A66;
+
+    margin-bottom:25px;
+
+    font-weight:600;
+
+}
+
+.dashboard-panel h3 i{
+
+    color:#4F8EF7;
+
+    margin-right:10px;
+
+}
+
+.medicine-list{
+
+    list-style:none;
+
+    padding:0;
+
+    margin:0;
+
+}
+
+.medicine-list li{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px 0;
+
+    border-bottom:1px solid #EDF2F7;
+
+}
+
+.medicine-list li:last-child{
+
+    border-bottom:none;
+
+}
+
+.quick-actions{
+
+    display:grid;
+
+    gap:15px;
+
+}
+
+.action-btn{
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#EEF5FF;
+
+    color:#4F8EF7;
+
+    padding:14px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+    cursor:pointer;
+
+}
+
+.action-btn:hover{
+
+    background:#4F8EF7;
+
+    color:#fff;
+
+}
+
+.action-btn i{
+
+    margin-right:10px;
+
+}
+
+@media(max-width:992px){
+
+    .dashboard-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+.sidebar ul{
+    list-style:none;
+    padding:0;
+}
+
+.sidebar li{
+    margin-bottom:12px;
+    border-radius:14px;
+    transition:.3s;
+}
+
+.sidebar li a{
+    display:flex;
+    align-items:center;
+    gap:14px;
+
+    padding:15px 18px;
+
+    text-decoration:none;
+
+    color:inherit;
+}
+
+.sidebar li:hover{
+
+    background:#EEF5FF;
+    color:#4F8EF7;
+
+}
+
+.sidebar li.active{
+
+    background:#4F8EF7;
+    color:white;
+
+}
+/* ===========================
+   Family Form
+=========================== */
+
+.family-form-card{
+
+    max-width:700px;
+
+    margin:30px auto;
+
+    background:rgba(255,255,255,.92);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:24px;
+
+    padding:35px;
+
+    box-shadow:0 15px 40px rgba(91,141,239,.10);
+
+}
+
+.family-form-card label{
+
+    font-weight:600;
+
+    color:#2D4A66;
+
+    margin-bottom:8px;
+
+}
+
+.family-form-card .form-control,
+.family-form-card .form-select{
+
+    border-radius:14px;
+
+    padding:14px 16px;
+
+}
+
+.family-form-card .btn{
+
+    width:100%;
+
+    margin-top:15px;
+
+}
+
+/* ===========================
+   Soft Action Buttons
+=========================== */
+
+.btn-soft-edit,
+.btn-soft-delete{
+
+    width:42px;
+    height:42px;
+
+    border:none;
+
+    border-radius:12px;
+
+    display:inline-flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+    margin-right:6px;
+
+}
+
+/* Edit */
+
+.btn-soft-edit{
+
+    background:#E8F2FF;
+
+    color:#4F8EF7;
+
+}
+
+.btn-soft-edit:hover{
+
+    background:#D6E8FF;
+
+    color:#2B6FD8;
+
+    transform:translateY(-2px);
+
+}
+
+/* Delete */
+
+.btn-soft-delete{
+
+    background:#FDECEC;
+
+    color:#E57373;
+
+}
+
+.btn-soft-delete:hover{
+
+    background:#FADADA;
+
+    color:#D9534F;
+
+    transform:translateY(-2px);
+
+}
+
+/* ===========================
+   Family Cards
+=========================== */
+
+.family-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fill,minmax(320px,1fr));
+
+    gap:22px;
+
+    margin-top:25px;
+
+}
+
+.family-member-card{
+
+    background:rgba(255,255,255,.94);
+
+    backdrop-filter:blur(14px);
+
+    border-radius:22px;
+
+    padding:25px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    box-shadow:0 15px 35px rgba(91,141,239,.08);
+
+    transition:.35s;
+
+}
+
+.family-member-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 20px 45px rgba(91,141,239,.15);
+
+}
+
+.member-avatar{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    background:#EAF3FF;
+
+    color:#4F8EF7;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:22px;
+
+    margin-right:18px;
+
+}
+
+.member-info{
+
+    flex:1;
+
+}
+
+.member-info h4{
+
+    margin:0;
+
+    color:#2D4A66;
+
+    font-size:20px;
+
+}
+
+.member-info p{
+
+    margin:6px 0;
+
+    color:#6C7A89;
+
+    font-weight:500;
+
+}
+
+.member-info span{
+
+    font-size:14px;
+
+    color:#9AA7B4;
+
+}
+
+.member-actions{
+
+    display:flex;
+
+    gap:10px;
+
+}
+
+.btn-edit{
+    background:#FFF4D8;
+    color:#A67800;
+    border:none;
+}
+
+.btn-edit:hover{
+    background:#FFEAB0;
+    color:#7A5A00;
+}
+
+.btn-delete{
+    background:#FDE2E4;
+    color:#C44569;
+    border:none;
+}
+
+.btn-delete:hover{
+    background:#F9CCD3;
+    color:#A52A4A;
+}
+
+/* Reminder form */
+.reminder-form{
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 25px 30px;
+}
+.quick-actions .action-btn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    text-decoration:none;
+}
+/* ================================
+   Reminder Popup
+================================ */
+
+.reminder-popup {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: all 0.3s ease;
+
+    z-index: 9999;
+}
+
+.reminder-popup.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.reminder-popup-box {
+    width: 380px;
+    max-width: 90%;
+
+    background: white;
+    border-radius: 20px;
+
+    padding: 35px;
+
+    text-align: center;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+
+    transform: scale(0.85);
+
+    transition: transform 0.3s ease;
+}
+
+.reminder-popup.show .reminder-popup-box {
+    transform: scale(1);
+}
+
+.reminder-popup-icon {
+    width: 70px;
+    height: 70px;
+
+    margin: 0 auto 20px;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #fff3cd;
+
+    color: #f0ad00;
+
+    font-size: 30px;
+
+    animation: reminderPulse 1s infinite;
+}
+
+.reminder-popup-box h3 {
+    margin-bottom: 10px;
+}
+
+.reminder-popup-box p {
+    margin-bottom: 25px;
+    color: #666;
+}
+
+#takenButton {
+    min-width: 130px;
+    border-radius: 10px;
+}
+
+@keyframes reminderPulse {
+
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.12);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+#reminderPopup {
+    position: fixed;
+    top: 30px;
+    right: 30px;
+    z-index: 99999;
+    animation: reminderSlideIn 0.4s ease;
+}
+
+.reminder-popup-content {
+    width: 330px;
+    padding: 25px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.reminder-popup-icon {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.reminder-popup-content h3 {
+    margin-bottom: 15px;
+}
+
+.reminder-popup-content p {
+    margin-bottom: 8px;
+}
+
+.reminder-popup-content .btn {
+    margin-top: 15px;
+    width: 100%;
+}
+
+@keyframes reminderSlideIn {
+    from {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}

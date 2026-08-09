@@ -1,0 +1,11 @@
+.env
+
+.vscode/
+.idea/
+
+*.log
+*.tmp
+*.temp
+
+.DS_Store
+Thumbs.db
